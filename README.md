@@ -6,7 +6,7 @@
 
 **Sees. Acts. Reports.**
 
-[▶ Watch the 25-second AI Hands promo](https://github.com/jeeveo/jeeveo/blob/main/Jeeveo-AI-Hands.mp4)
+[Download the 25-second AI Hands promo (MP4)](https://github.com/jeeveo/jeeveo/blob/main/Jeeveo-AI-Hands.mp4)
 
 [![Website](https://img.shields.io/badge/EXPLORE-jeeveo.com-0969DA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jeeveo.com)
 
